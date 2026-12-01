@@ -1,0 +1,79 @@
+time,timezone,currency,impact,impact_level,event,detail,actual,forecast,previous,day,date,datetime_utc,scraped_at
+09:00,Asia/Karachi,EUR,orange,medium,Core CPI Flash Estimate y/y,https://www.forexfactory.com/calendar?month=December#detail=151334,2.4%,,,Tue,01/12/2026,2026-12-01T04:00:00Z,2026-12-01T15:50:30.851683+00:00
+09:00,Asia/Karachi,EUR,orange,medium,CPI Flash Estimate y/y,https://www.forexfactory.com/calendar?month=December#detail=151333,3.7%,,,Tue,01/12/2026,2026-12-01T04:00:00Z,2026-12-01T15:50:30.851683+00:00
+14:00,Asia/Karachi,USD,orange,medium,ISM Manufacturing PMI,https://www.forexfactory.com/calendar?month=December#detail=146586,55.4,,,Tue,01/12/2026,2026-12-01T09:00:00Z,2026-12-01T15:50:30.851683+00:00
+14:00,Asia/Karachi,USD,orange,medium,JOLTS Job Openings,https://www.forexfactory.com/calendar?month=December#detail=149799,7.74M,,,Tue,01/12/2026,2026-12-01T09:00:00Z,2026-12-01T15:50:30.851683+00:00
+07:40,Asia/Karachi,EUR,orange,medium,ECB President Lagarde Speaks,https://www.forexfactory.com/calendar?month=December#detail=157092,,,,Wed,02/12/2026,2026-12-02T02:40:00Z,2026-12-01T15:50:30.851683+00:00
+08:00,Asia/Karachi,EUR,orange,medium,ECB President Lagarde Speaks,https://www.forexfactory.com/calendar?month=December#detail=157103,,,,Thu,03/12/2026,2026-12-03T03:00:00Z,2026-12-01T15:50:30.851683+00:00
+14:00,Asia/Karachi,USD,orange,medium,ISM Services PMI,https://www.forexfactory.com/calendar?month=December#detail=146610,,,,Thu,03/12/2026,2026-12-03T09:00:00Z,2026-12-01T15:50:30.851683+00:00
+12:30,Asia/Karachi,CAD,red,high,Employment Change,https://www.forexfactory.com/calendar?month=December#detail=149202,,,,Fri,04/12/2026,2026-12-04T07:30:00Z,2026-12-01T15:50:30.851683+00:00
+12:30,Asia/Karachi,CAD,red,high,Unemployment Rate,https://www.forexfactory.com/calendar?month=December#detail=149203,,,,Fri,04/12/2026,2026-12-04T07:30:00Z,2026-12-01T15:50:30.851683+00:00
+12:30,Asia/Karachi,USD,red,high,Average Hourly Earnings m/m,https://www.forexfactory.com/calendar?month=December#detail=146938,,,,Fri,04/12/2026,2026-12-04T07:30:00Z,2026-12-01T15:50:30.851683+00:00
+12:30,Asia/Karachi,USD,red,high,Non-Farm Employment Change,https://www.forexfactory.com/calendar?month=December#detail=146913,,,,Fri,04/12/2026,2026-12-04T07:30:00Z,2026-12-01T15:50:30.851683+00:00
+12:30,Asia/Karachi,USD,red,high,Unemployment Rate,https://www.forexfactory.com/calendar?month=December#detail=146926,,,,Fri,04/12/2026,2026-12-04T07:30:00Z,2026-12-01T15:50:30.851683+00:00
+14:00,Asia/Karachi,USD,orange,medium,Prelim UoM Consumer Sentiment,https://www.forexfactory.com/calendar?month=December#detail=148581,,,,Fri,04/12/2026,2026-12-04T09:00:00Z,2026-12-01T15:50:30.851683+00:00
+14:00,Asia/Karachi,USD,orange,medium,Prelim UoM Inflation Expectations,https://www.forexfactory.com/calendar?month=December#detail=148593,,,,Fri,04/12/2026,2026-12-04T09:00:00Z,2026-12-01T15:50:30.851683+00:00
+All Day,Asia/Karachi,EUR,gray,holiday,Italian Bank Holiday,https://www.forexfactory.com/calendar?month=December#detail=151726,,,,Tue,08/12/2026,,2026-12-01T15:50:30.851683+00:00
+13:45,Asia/Karachi,CAD,red,high,BOC Rate Statement,https://www.forexfactory.com/calendar?month=December#detail=146546,,,,Wed,09/12/2026,2026-12-09T08:45:00Z,2026-12-01T15:50:30.851683+00:00
+13:45,Asia/Karachi,CAD,red,high,Overnight Rate,https://www.forexfactory.com/calendar?month=December#detail=146538,,,,Wed,09/12/2026,2026-12-09T08:45:00Z,2026-12-01T15:50:30.851683+00:00
+14:30,Asia/Karachi,CAD,red,high,BOC Press Conference,https://www.forexfactory.com/calendar?month=December#detail=146558,,,,Wed,09/12/2026,2026-12-09T09:30:00Z,2026-12-01T15:50:30.851683+00:00
+18:00,Asia/Karachi,USD,red,high,Federal Funds Rate,https://www.forexfactory.com/calendar?month=December#detail=146501,,,,Wed,09/12/2026,2026-12-09T13:00:00Z,2026-12-01T15:50:30.851683+00:00
+18:00,Asia/Karachi,USD,red,high,FOMC Economic Projections,https://www.forexfactory.com/calendar?month=December#detail=146513,,,,Wed,09/12/2026,2026-12-09T13:00:00Z,2026-12-01T15:50:30.851683+00:00
+18:00,Asia/Karachi,USD,red,high,FOMC Statement,https://www.forexfactory.com/calendar?month=December#detail=146509,,,,Wed,09/12/2026,2026-12-09T13:00:00Z,2026-12-01T15:50:30.851683+00:00
+18:30,Asia/Karachi,USD,red,high,FOMC Press Conference,https://www.forexfactory.com/calendar?month=December#detail=146521,,,,Wed,09/12/2026,2026-12-09T13:30:00Z,2026-12-01T15:50:30.851683+00:00
+12:30,Asia/Karachi,USD,red,high,Core CPI m/m,https://www.forexfactory.com/calendar?month=December#detail=148370,,,,Thu,10/12/2026,2026-12-10T07:30:00Z,2026-12-01T15:50:30.851683+00:00
+12:30,Asia/Karachi,USD,red,high,Core CPI y/y,https://www.forexfactory.com/calendar?month=December#detail=153059,,,,Thu,10/12/2026,2026-12-10T07:30:00Z,2026-12-01T15:50:30.851683+00:00
+12:30,Asia/Karachi,USD,red,high,CPI m/m,https://www.forexfactory.com/calendar?month=December#detail=148341,,,,Thu,10/12/2026,2026-12-10T07:30:00Z,2026-12-01T15:50:30.851683+00:00
+12:30,Asia/Karachi,USD,red,high,CPI y/y,https://www.forexfactory.com/calendar?month=December#detail=148355,,,,Thu,10/12/2026,2026-12-10T07:30:00Z,2026-12-01T15:50:30.851683+00:00
+12:30,Asia/Karachi,USD,orange,medium,Unemployment Claims,https://www.forexfactory.com/calendar?month=December#detail=147027,,,,Thu,10/12/2026,2026-12-10T07:30:00Z,2026-12-01T15:50:30.851683+00:00
+06:00,Asia/Karachi,GBP,red,high,GDP m/m,https://www.forexfactory.com/calendar?month=December#detail=151578,,,,Fri,11/12/2026,2026-12-11T01:00:00Z,2026-12-01T15:50:30.851683+00:00
+12:30,Asia/Karachi,CAD,red,high,CPI m/m,https://www.forexfactory.com/calendar?month=December#detail=149181,,,,Mon,14/12/2026,2026-12-14T07:30:00Z,2026-12-01T15:50:30.851683+00:00
+12:30,Asia/Karachi,CAD,red,high,Median CPI y/y,https://www.forexfactory.com/calendar?month=December#detail=149182,,,,Mon,14/12/2026,2026-12-14T07:30:00Z,2026-12-01T15:50:30.851683+00:00
+12:30,Asia/Karachi,CAD,red,high,Trimmed CPI y/y,https://www.forexfactory.com/calendar?month=December#detail=149183,,,,Mon,14/12/2026,2026-12-14T07:30:00Z,2026-12-01T15:50:30.851683+00:00
+12:30,Asia/Karachi,CAD,orange,medium,Common CPI y/y,https://www.forexfactory.com/calendar?month=December#detail=149179,,,,Mon,14/12/2026,2026-12-14T07:30:00Z,2026-12-01T15:50:30.851683+00:00
+06:00,Asia/Karachi,GBP,red,high,Unemployment Rate,https://www.forexfactory.com/calendar?month=December#detail=151098,,,,Tue,15/12/2026,2026-12-15T01:00:00Z,2026-12-01T15:50:30.851683+00:00
+06:00,Asia/Karachi,GBP,orange,medium,Average Earnings Index 3m/y,https://www.forexfactory.com/calendar?month=December#detail=151099,,,,Tue,15/12/2026,2026-12-15T01:00:00Z,2026-12-01T15:50:30.851683+00:00
+12:30,Asia/Karachi,USD,red,high,Core PPI m/m,https://www.forexfactory.com/calendar?month=December#detail=148406,,,,Tue,15/12/2026,2026-12-15T07:30:00Z,2026-12-01T15:50:30.851683+00:00
+12:30,Asia/Karachi,USD,red,high,PPI m/m,https://www.forexfactory.com/calendar?month=December#detail=148394,,,,Tue,15/12/2026,2026-12-15T07:30:00Z,2026-12-01T15:50:30.851683+00:00
+06:00,Asia/Karachi,GBP,red,high,CPI y/y,https://www.forexfactory.com/calendar?month=December#detail=151466,,,,Wed,16/12/2026,2026-12-16T01:00:00Z,2026-12-01T15:50:30.851683+00:00
+07:15,Asia/Karachi,EUR,orange,medium,French Flash Manufacturing PMI,https://www.forexfactory.com/calendar?month=December#detail=147687,,,,Wed,16/12/2026,2026-12-16T02:15:00Z,2026-12-01T15:50:30.851683+00:00
+07:15,Asia/Karachi,EUR,orange,medium,French Flash Services PMI,https://www.forexfactory.com/calendar?month=December#detail=147688,,,,Wed,16/12/2026,2026-12-16T02:15:00Z,2026-12-01T15:50:30.851683+00:00
+07:30,Asia/Karachi,EUR,orange,medium,German Flash Manufacturing PMI,https://www.forexfactory.com/calendar?month=December#detail=147689,,,,Wed,16/12/2026,2026-12-16T02:30:00Z,2026-12-01T15:50:30.851683+00:00
+07:30,Asia/Karachi,EUR,orange,medium,German Flash Services PMI,https://www.forexfactory.com/calendar?month=December#detail=147690,,,,Wed,16/12/2026,2026-12-16T02:30:00Z,2026-12-01T15:50:30.851683+00:00
+08:30,Asia/Karachi,GBP,orange,medium,Flash Manufacturing PMI,https://www.forexfactory.com/calendar?month=December#detail=147691,,,,Wed,16/12/2026,2026-12-16T03:30:00Z,2026-12-01T15:50:30.851683+00:00
+08:30,Asia/Karachi,GBP,orange,medium,Flash Services PMI,https://www.forexfactory.com/calendar?month=December#detail=147692,,,,Wed,16/12/2026,2026-12-16T03:30:00Z,2026-12-01T15:50:30.851683+00:00
+12:30,Asia/Karachi,USD,red,high,Core Retail Sales m/m,https://www.forexfactory.com/calendar?month=December#detail=148048,,,,Wed,16/12/2026,2026-12-16T07:30:00Z,2026-12-01T15:50:30.851683+00:00
+12:30,Asia/Karachi,USD,red,high,Retail Sales m/m,https://www.forexfactory.com/calendar?month=December#detail=148036,,,,Wed,16/12/2026,2026-12-16T07:30:00Z,2026-12-01T15:50:30.851683+00:00
+Day 1,Asia/Karachi,EUR,orange,medium,EU Economic Summit,https://www.forexfactory.com/calendar?month=December#detail=155117,,,,Thu,17/12/2026,,2026-12-01T15:50:30.851683+00:00
+11:00,Asia/Karachi,GBP,red,high,Monetary Policy Summary,https://www.forexfactory.com/calendar?month=December#detail=150727,,,,Thu,17/12/2026,2026-12-17T06:00:00Z,2026-12-01T15:50:30.851683+00:00
+11:00,Asia/Karachi,GBP,red,high,MPC Official Bank Rate Votes,https://www.forexfactory.com/calendar?month=December#detail=150729,,,,Thu,17/12/2026,2026-12-17T06:00:00Z,2026-12-01T15:50:30.851683+00:00
+11:00,Asia/Karachi,GBP,red,high,Official Bank Rate,https://www.forexfactory.com/calendar?month=December#detail=150728,,,,Thu,17/12/2026,2026-12-17T06:00:00Z,2026-12-01T15:50:30.851683+00:00
+12:15,Asia/Karachi,EUR,red,high,Main Refinancing Rate,https://www.forexfactory.com/calendar?month=December#detail=150544,,,,Thu,17/12/2026,2026-12-17T07:15:00Z,2026-12-01T15:50:30.851683+00:00
+12:15,Asia/Karachi,EUR,red,high,Monetary Policy Statement,https://www.forexfactory.com/calendar?month=December#detail=150545,,,,Thu,17/12/2026,2026-12-17T07:15:00Z,2026-12-01T15:50:30.851683+00:00
+12:30,Asia/Karachi,USD,orange,medium,Philly Fed Manufacturing Index,https://www.forexfactory.com/calendar?month=December#detail=146966,,,,Thu,17/12/2026,2026-12-17T07:30:00Z,2026-12-01T15:50:30.851683+00:00
+12:30,Asia/Karachi,USD,orange,medium,Unemployment Claims,https://www.forexfactory.com/calendar?month=December#detail=147028,,,,Thu,17/12/2026,2026-12-17T07:30:00Z,2026-12-01T15:50:30.851683+00:00
+12:45,Asia/Karachi,EUR,red,high,ECB Press Conference,https://www.forexfactory.com/calendar?month=December#detail=150543,,,,Thu,17/12/2026,2026-12-17T07:45:00Z,2026-12-01T15:50:30.851683+00:00
+06:00,Asia/Karachi,GBP,orange,medium,Retail Sales m/m,https://www.forexfactory.com/calendar?month=December#detail=151613,,,,Fri,18/12/2026,2026-12-18T01:00:00Z,2026-12-01T15:50:30.851683+00:00
+Day 2,Asia/Karachi,EUR,orange,medium,EU Economic Summit,https://www.forexfactory.com/calendar?month=December#detail=155118,,,,Fri,18/12/2026,,2026-12-01T15:50:30.851683+00:00
+14:00,Asia/Karachi,USD,orange,medium,Revised UoM Consumer Sentiment,https://www.forexfactory.com/calendar?month=December#detail=148605,,,,Fri,18/12/2026,2026-12-18T09:00:00Z,2026-12-01T15:50:30.851683+00:00
+14:00,Asia/Karachi,USD,orange,medium,Revised UoM Inflation Expectations,https://www.forexfactory.com/calendar?month=December#detail=148617,,,,Fri,18/12/2026,2026-12-18T09:00:00Z,2026-12-01T15:50:30.851683+00:00
+Tentative,Asia/Karachi,USD,orange,medium,Treasury Currency Report,https://www.forexfactory.com/calendar?month=December#detail=148787,,,,Fri,18/12/2026,,2026-12-01T15:50:30.851683+00:00
+14:00,Asia/Karachi,USD,orange,medium,CB Consumer Confidence,https://www.forexfactory.com/calendar?month=December#detail=146889,,,,Tue,22/12/2026,2026-12-22T09:00:00Z,2026-12-01T15:50:30.851683+00:00
+12:30,Asia/Karachi,CAD,red,high,GDP m/m,https://www.forexfactory.com/calendar?month=December#detail=149230,,,,Wed,23/12/2026,2026-12-23T07:30:00Z,2026-12-01T15:50:30.851683+00:00
+12:30,Asia/Karachi,USD,red,high,Core PCE Price Index m/m,https://www.forexfactory.com/calendar?month=December#detail=148238,,,,Wed,23/12/2026,2026-12-23T07:30:00Z,2026-12-01T15:50:30.851683+00:00
+12:30,Asia/Karachi,USD,red,high,Final GDP q/q,https://www.forexfactory.com/calendar?month=December#detail=148313,,,,Wed,23/12/2026,2026-12-23T07:30:00Z,2026-12-01T15:50:30.851683+00:00
+12:30,Asia/Karachi,USD,orange,medium,Final GDP Price Index q/q,https://www.forexfactory.com/calendar?month=December#detail=148317,,,,Wed,23/12/2026,2026-12-23T07:30:00Z,2026-12-01T15:50:30.851683+00:00
+All Day,Asia/Karachi,EUR,gray,holiday,German Bank Holiday,https://www.forexfactory.com/calendar?month=December#detail=151684,,,,Thu,24/12/2026,,2026-12-01T15:50:30.851683+00:00
+12:30,Asia/Karachi,USD,orange,medium,Unemployment Claims,https://www.forexfactory.com/calendar?month=December#detail=147029,,,,Thu,24/12/2026,2026-12-24T07:30:00Z,2026-12-01T15:50:30.851683+00:00
+All Day,Asia/Karachi,EUR,gray,holiday,French Bank Holiday,https://www.forexfactory.com/calendar?month=December#detail=151669,,,,Fri,25/12/2026,,2026-12-01T15:50:30.851683+00:00
+All Day,Asia/Karachi,EUR,gray,holiday,German Bank Holiday,https://www.forexfactory.com/calendar?month=December#detail=151685,,,,Fri,25/12/2026,,2026-12-01T15:50:30.851683+00:00
+All Day,Asia/Karachi,EUR,gray,holiday,Italian Bank Holiday,https://www.forexfactory.com/calendar?month=December#detail=151727,,,,Fri,25/12/2026,,2026-12-01T15:50:30.851683+00:00
+All Day,Asia/Karachi,GBP,gray,holiday,Bank Holiday,https://www.forexfactory.com/calendar?month=December#detail=151632,,,,Fri,25/12/2026,,2026-12-01T15:50:30.851683+00:00
+All Day,Asia/Karachi,CAD,gray,holiday,Bank Holiday,https://www.forexfactory.com/calendar?month=December#detail=146492,,,,Fri,25/12/2026,,2026-12-01T15:50:30.851683+00:00
+All Day,Asia/Karachi,USD,gray,holiday,Bank Holiday,https://www.forexfactory.com/calendar?month=December#detail=146481,,,,Fri,25/12/2026,,2026-12-01T15:50:30.851683+00:00
+06:29,Asia/Karachi,EUR,orange,medium,German Prelim CPI m/m,https://www.forexfactory.com/calendar?month=December#detail=151223,,,,Mon,28/12/2026,2026-12-28T01:29:00Z,2026-12-01T15:50:30.851683+00:00
+All Day,Asia/Karachi,GBP,gray,holiday,Bank Holiday,https://www.forexfactory.com/calendar?month=December#detail=151633,,,,Mon,28/12/2026,,2026-12-01T15:50:30.851683+00:00
+All Day,Asia/Karachi,CAD,gray,holiday,Bank Holiday,https://www.forexfactory.com/calendar?month=December#detail=146493,,,,Mon,28/12/2026,,2026-12-01T15:50:30.851683+00:00
+18:00,Asia/Karachi,USD,red,high,FOMC Meeting Minutes,https://www.forexfactory.com/calendar?month=December#detail=146530,,,,Wed,30/12/2026,2026-12-30T13:00:00Z,2026-12-01T15:50:30.851683+00:00
+All Day,Asia/Karachi,EUR,gray,holiday,German Bank Holiday,https://www.forexfactory.com/calendar?month=December#detail=151686,,,,Thu,31/12/2026,,2026-12-01T15:50:30.851683+00:00
+12:30,Asia/Karachi,USD,orange,medium,Unemployment Claims,https://www.forexfactory.com/calendar?month=December#detail=147030,,,,Thu,31/12/2026,2026-12-31T07:30:00Z,2026-12-01T15:50:30.851683+00:00
